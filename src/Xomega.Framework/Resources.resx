@@ -369,7 +369,7 @@ Do you want to discard them and close the view?</value>
     <comment>{0}=Rows returned, {1}=Total rows</comment>
   </data>
   <data name="Errors_CloseAll" xml:space="preserve">
-    <value>Shft+click to close all.</value>
+    <value>Shift+click to close all.</value>
   </data>
   <data name="Action_Restore" xml:space="preserve">
     <value>Restore</value>

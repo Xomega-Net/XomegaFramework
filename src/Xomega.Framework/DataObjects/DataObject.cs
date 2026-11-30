@@ -93,7 +93,7 @@ namespace Xomega.Framework
 
             // add reload action for existing objects, and make it enabled only when the object is not new and not modified
             ReloadAction = new ActionProperty(this, Messages.Action_Reload);
-            ReloadAction.SetComputedEnabled(ComputedExpressions.ObjectIsNotNew, this);
+            ReloadAction.SetComputedVisible(ComputedExpressions.ObjectIsNotNew, this);
             ReloadAction.SetComputedEnabled(ComputedExpressions.ObjectIsNotModified, this);
 
             // call subclass initialization in a separate method

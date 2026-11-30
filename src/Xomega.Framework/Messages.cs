@@ -419,7 +419,7 @@ namespace Xomega.Framework
         public const string Service_MaxRows = "Service_MaxRows";
 
         /// <summary>
-        /// Shft+click to close all.
+        /// Shift+click to close all.
         /// </summary>
         public const string Errors_CloseAll = "Errors_CloseAll";
 
